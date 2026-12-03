@@ -17,6 +17,8 @@ jobs:
 
       - name: Set up golangci-lint
         uses: golangci/golangci-lint-action@v8
+        with:
+          version: v2.12.0
 
       - name: Format
         run: tools/run-format
